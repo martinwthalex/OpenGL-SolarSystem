@@ -19,18 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Third-party content
-
-The MIT License above covers only the original code in this repository. The
-following items belong to their authors and keep their own terms:
-
-- shared/code/: utility code by Ángel Rodríguez (U-tad), released into the
-  public domain by its author.
-- Planet textures: Solar System Scope (https://www.solarsystemscope.com/textures/),
-  CC BY 4.0.
-- Sphere model: https://github.com/melfm/openGL-shading-texture
-- External libraries downloaded by libraries/download-libraries.py keep their
-  own licenses.
